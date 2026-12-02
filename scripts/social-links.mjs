@@ -25,6 +25,9 @@ export const serialize = v => JSON.stringify(stable(v), null, 2) + '\n';
 // Apex host only, posts or talks, lowercase slug, whole path segment (no deeper path), not glued to another host.
 const PAGE_URL = /(?<![\w.@/-])https:\/\/damianflynn\.com\/(posts|talks)\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(?=[?#\s)\]>"'.,;:!]|$)/;
 
+// Short announcement links, https://damianflynn.com/p|t/<li|x|bs>/<slug>, redirect to the page (functions/_shared/short.js).
+const SHORT_URL = /(?<![\w.@/-])https:\/\/damianflynn\.com\/(p|t)\/(?:li|x|bs)\/([a-z0-9]+(?:-[a-z0-9]+)*)(?=[?#\s)\]>"'.,;:!/]|$)/;
+
 export function textsOf(post, entry) {
   const out = [];
   const add = t => { if (typeof t === 'string' && t) out.push(t); };
@@ -36,7 +39,10 @@ export function textsOf(post, entry) {
   return out;
 }
 export function findPage(texts) {
-  for (const t of texts) { const m = PAGE_URL.exec(t); if (m) return { kind: m[1], slug: m[2] }; }
+  for (const t of texts) {
+    const m = PAGE_URL.exec(t); if (m) return { kind: m[1], slug: m[2] };
+    const s = SHORT_URL.exec(t); if (s) return { kind: s[1] === 'p' ? 'posts' : 'talks', slug: s[2] };
+  }
   return null;
 }
 
