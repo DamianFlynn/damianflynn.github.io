@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T14:04:05.630Z",
+  "fetchedAt": "2026-12-02T14:04:27.647Z",
   "page": "/posts/comments-without-a-comment-system/",
   "threads": [
     {
@@ -7,6 +7,12 @@
       "count": 0,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2128127932983828535"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7533893632244977664/"
     }
   ]
 }
