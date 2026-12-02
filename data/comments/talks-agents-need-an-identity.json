@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-24T09:48:56.796Z",
+  "fetchedAt": "2026-12-02T14:04:05.630Z",
   "page": "/talks/agents-need-an-identity/",
   "threads": [
     {
@@ -44,9 +44,20 @@
           "likes": 0,
           "replies": [],
           "text": "Agents running as the person who set them up is close to the default right now. On your question I'd draw the line at anything that leaves the team. A draft is cheap to fix, a sent message isn't."
+        },
+        {
+          "author": {
+            "handle": "trevorcoen",
+            "name": "Trevor Coen"
+          },
+          "createdAt": "2026-11-28T07:54:12.179Z",
+          "id": "urn:li:comment:(urn:li:activity:7530541470781562881,7532351123580436480)",
+          "likes": 0,
+          "replies": [],
+          "text": "Can certificates be used for identity and permissions with revocation as the kill switch?"
         }
       ],
-      "count": 2,
+      "count": 3,
       "platform": "linkedin",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7530541469049229314/"
     },
