@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T14:04:27.647Z",
+  "fetchedAt": "2026-12-02T17:02:54.073Z",
   "page": "/posts/comments-without-a-comment-system/",
   "threads": [
     {
@@ -13,6 +13,12 @@
       "count": 0,
       "platform": "linkedin",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7533893632244977664/"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/damianflynn.com/post/3n3owugeyfl2a"
     }
   ]
 }
