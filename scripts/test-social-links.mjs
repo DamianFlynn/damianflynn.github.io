@@ -23,6 +23,13 @@ test('page link per platform, from the recorded shapes (LinkedIn firstComment, X
   for (const n of ['dublin-linkedin', 'dublin-x', 'dublin-bluesky']) assert.deepEqual(findPage(textsOf(fx(n), fx(n).platforms[0])), TALK, n);
 });
 
+test('short announcement links resolve to the page, lookalikes do not', () => {
+  assert.deepEqual(findPage(['Read https://damianflynn.com/p/li/my-post']), { kind: 'posts', slug: 'my-post' });
+  assert.deepEqual(findPage(['https://damianflynn.com/t/x/a-talk\n#Tag']), { kind: 'talks', slug: 'a-talk' });
+  assert.deepEqual(findPage(['https://damianflynn.com/p/bs/my-post/']), { kind: 'posts', slug: 'my-post' });
+  for (const bad of ['https://damianflynn.com/p/fb/my-post', 'https://damianflynn.com.evil.example/p/li/my-post', 'https://damianflynn.com/p/li/Bad_Slug']) assert.equal(findPage([bad]), null, bad);
+});
+
 test('page link: first match wins; other hosts, lookalikes, deeper paths and uppercase slugs are ignored', () => {
   assert.deepEqual(findPage(['see https://damianflynn.com/talks/a-b/?utm=1 and https://damianflynn.com/posts/c/']), { kind: 'talks', slug: 'a-b' });
   assert.deepEqual(findPage(['x', 'https://damianflynn.com/posts/c/#frag']), { kind: 'posts', slug: 'c' });
