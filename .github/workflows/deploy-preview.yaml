@@ -68,6 +68,8 @@ jobs:
           echo "📦 Installing Hugo modules..."
           hugo mod tidy
           hugo mod get -u
+          # TEMPORARY (theme PR 41 check): build the preview with the theme fix branch
+          hugo mod get github.com/DamianFlynn/hugo-haptic-theme@fix/post-title-h1
           echo ""
           echo "📊 Module Graph:"
           hugo mod graph
