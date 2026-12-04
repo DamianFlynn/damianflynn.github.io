@@ -1,0 +1,5 @@
+# deploy-preview.yaml uses HUGO_ENV=development; production keeps _default.
+title = "Making Incredible Technology; Incredibly Simple"
+
+[params.header.title]
+name = "Making Incredible Technology; Incredibly Simple"
