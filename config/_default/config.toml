@@ -1,5 +1,5 @@
 baseURL = "https://damianflynn.com"  
-languageCode = "en-us"
+locale = "en-us"
 defaultContentLanguage = "en"
 
 title = "Incredible Technology, Incredibly Simple"
