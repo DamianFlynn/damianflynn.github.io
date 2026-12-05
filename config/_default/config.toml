@@ -2,7 +2,7 @@ baseURL = "https://damianflynn.com"
 locale = "en-us"
 defaultContentLanguage = "en"
 
-title = "Incredible Technology, Incredibly Simple"
+title = "Making Incredible Technology; Incredibly Simple"
 description = "Streamlining the Digital Landscape with Cloud, DevOps, AI and Intelligent Buildings"
 keywords = ["Azure", "DevOps", "IaC", "AI"]
 
