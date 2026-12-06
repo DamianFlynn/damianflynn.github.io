@@ -235,7 +235,7 @@ paginate = 10
     [page.seo.publisher]
       # Publisher info
       logoUrl = "/images/avatar-2026.webp"
-      name = "xxxx"
+      name = "Damian Flynn"
 
     [page.related]
       enable = true
@@ -360,7 +360,7 @@ paginate = 10
 [sponsor]
   enable = false
   bio = "If you find this post helpful, please consider sponsoring."
-  link = "https://github.com/sponsors/HEIGE-PCloud"
+  link = ""
   # custom = "<a href=\"https://www.buymeacoffee.com/PCloud\" target=\"_blank\"><img src=\"https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png\" alt=\"Buy Me A Coffee\" style=\"height: 40px !important;width: 145 !important;\" ></a>"
 
 [typeit]
@@ -376,7 +376,7 @@ paginate = 10
 # App icon config
 [app]
   # optional site title override for the app when added to an iOS home screen or Android launcher
-  title = "TechSimplified"
+  title = "Damian Flynn"
   # whether to omit favicon resource links
   noFavicon = false
   # modern SVG favicon to use in place of older style .png and .ico files
@@ -433,8 +433,8 @@ paginate = 10
 
 # Site SEO config
 [seo]
-  image = "/images/Apple-Devices-Preview.png"
-  thumbnailUrl = "/images/screenshot.png"
+  image = "/images/avatar-2026.webp"
+  thumbnailUrl = "/images/avatar-2026.webp"
 
 # Analytics config
 [analytics]
