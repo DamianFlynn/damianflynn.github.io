@@ -28,10 +28,3 @@ enableEmoji = true
     [[module.imports.mounts]]
       source = "static"
       target = "static"
-
-# A post counts as updated only when its note carries an explicit `lastmod` date.
-# Without one, the last-modified date is the publish date: a mechanical fix (a dead
-# link, a stray footer) no longer lists the post under Recently Updated or changes
-# its "Updated" line. Git commit dates are not used.
-[frontmatter]
-  lastmod = ["lastmod", "date", "publishDate"]
