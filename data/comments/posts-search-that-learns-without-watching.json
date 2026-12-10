@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T16:13:19.878Z",
+  "fetchedAt": "2026-12-10T16:42:26.008Z",
   "page": "/posts/search-that-learns-without-watching/",
   "threads": [
     {
@@ -7,6 +7,18 @@
       "count": 0,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2131059562983625079"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536832547163664384/"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/damianflynn.com/post/3n4dbukxngk2p"
     }
   ]
 }
