@@ -16,18 +16,18 @@
   "platforms": {
     "bluesky": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z"
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z"
     },
     "linkedin": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z"
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z"
     },
     "x": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z"
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z"
     }
   },
   "seen": [
@@ -160,8 +160,8 @@
       "count": 0,
       "created": "2026-12-08T12:02:45.444Z",
       "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n45sjg5tzx2x",
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z",
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z",
       "newest": ""
     },
     "bluesky:3n4cq4chrsj2f": {
@@ -170,8 +170,8 @@
       "count": 0,
       "created": "2026-12-10T11:02:56.650Z",
       "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n4cq4chrsj2f",
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z",
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z",
       "newest": ""
     },
     "linkedin:7530541469049229314": {
@@ -210,8 +210,18 @@
       "count": 1,
       "created": "2026-12-08T12:06:49.684Z",
       "id": "urn:li:share:7536038562429886464",
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z",
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z",
+      "newest": ""
+    },
+    "linkedin:7536758046832730112": {
+      "accountId": "6a4c1a569d9472faae9d2d0c",
+      "consecutiveFailures": 0,
+      "count": 1,
+      "created": "2026-12-10T11:45:48.143Z",
+      "id": "urn:li:share:7536758046832730112",
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z",
       "newest": ""
     },
     "x:2124775768513204629": {
@@ -250,8 +260,8 @@
       "count": 0,
       "created": "2026-12-08T12:12:40.000Z",
       "id": "2130274358031462619",
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z",
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z",
       "newest": ""
     },
     "x:2130979018363040026": {
@@ -260,8 +270,8 @@
       "count": 0,
       "created": "2026-12-10T10:52:44.000Z",
       "id": "2130979018363040026",
-      "lastAttempt": "2026-12-10T11:03:51.471Z",
-      "lastSuccess": "2026-12-10T11:03:51.471Z",
+      "lastAttempt": "2026-12-10T11:46:17.431Z",
+      "lastSuccess": "2026-12-10T11:46:17.431Z",
       "newest": ""
     }
   }

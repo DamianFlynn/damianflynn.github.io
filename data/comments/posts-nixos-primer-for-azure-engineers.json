@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T11:03:51.471Z",
+  "fetchedAt": "2026-12-10T11:46:17.431Z",
   "page": "/posts/nixos-primer-for-azure-engineers/",
   "threads": [
     {
@@ -7,6 +7,12 @@
       "count": 0,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2130979018363040026"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7536758046832730112/"
     },
     {
       "comments": [],
