@@ -1,5 +1,5 @@
 {
-  "gardenSha": "8f016f570d6a732f6e18b889cac020ed624177ed",
+  "gardenSha": "40d9268e87e6a5b73394eab595ec5334c21f8c9f",
   "pages": {
     "content/talks/agents-need-an-identity/index.md": {
       "kind": "talks",
@@ -16,18 +16,18 @@
   "platforms": {
     "bluesky": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-16T22:22:21.642Z",
-      "lastSuccess": "2026-12-16T22:22:21.642Z"
+      "lastAttempt": "2026-12-17T02:37:52.172Z",
+      "lastSuccess": "2026-12-17T02:37:52.172Z"
     },
     "linkedin": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-16T22:22:21.642Z",
-      "lastSuccess": "2026-12-16T22:22:21.642Z"
+      "lastAttempt": "2026-12-17T02:37:52.172Z",
+      "lastSuccess": "2026-12-17T02:37:52.172Z"
     },
     "x": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-16T22:22:21.642Z",
-      "lastSuccess": "2026-12-16T22:22:21.642Z"
+      "lastAttempt": "2026-12-17T02:37:52.172Z",
+      "lastSuccess": "2026-12-17T02:37:52.172Z"
     }
   },
   "seen": [
@@ -47,7 +47,6 @@
     "1f88e7d0d3ccdf645a15042ecb92a1d5a7461068",
     "2012983e3ddaa17c0750a513fabc36ba89f5254f",
     "21ce645db7a948f8a3ee23e25b8d6a6ddd5d42f8",
-    "25819608ed60f2198f71cd6e0993a391c2e1d0a0",
     "26eae4232784884f6f33141c30743b9218cd0c11",
     "279e789178c92249a24af81f8a9a649c4a2bf4db",
     "2abfbf04ecdd4e118b29081e65a52c47df8c5c59",
@@ -91,7 +90,6 @@
     "9eee7ecdf96a76af6896e695ff7f1d5b499b30c1",
     "9fab3bbfa66892b9e5a083bb4e2a4848fa78803f",
     "9fd10a80318f408b8e4c9cb231d71227eab587d7",
-    "a0e8078e445bbbe365dee36b650ea3963c293fe3",
     "abfffe509ea628e7e7df716358e48eea3ff425d6",
     "ade435642ced6c491f0540a3bb06f29fae1ef6e3",
     "b412eabe858f6c5c9fe240751edfd0f90b21bb8d",
@@ -118,12 +116,14 @@
     "df894c9407c05aef54931c719fa447ef54f0c82c",
     "e67f14f6106459fbbb1083af9534163ff245f383",
     "e69a3ee7e7a5bd1fc9c5a23e1114f93df335bc15",
+    "e95fc11ccea85f9a06b23d452ac678e38da2626d",
     "ecc3a24e0e592e9bfa158f805c3a187e17b8d5a3",
     "ee80ad1141944d8bcd9d73a1ca1128d12fb9aa45",
     "f0340504903b7f962f9ab13732e47d7507bbf202",
     "f03503b69c9f1b8163365b2e183833680dbef694",
     "f3024c8b7ca3f853fdcfed66e4620cafe8026811",
     "f5019d422d4fd4c6187035dd4e7cfcde9f16280e",
+    "f7d95e0b9348ca81aef499ae1c4abd3c9b9d0528",
     "f9f0ae2bf0bbcf9f23b7a59a9c94698ab6af0635",
     "fc6f76b728b9cb5adea96a6953894071ada6913f",
     "fddd8e7488e6f2502a40769f52a9dbdf1a829b43"
@@ -195,8 +195,8 @@
       "count": 0,
       "created": "2026-12-15T11:02:48.345Z",
       "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n4pcgnouse2e",
-      "lastAttempt": "2026-12-16T22:22:21.642Z",
-      "lastSuccess": "2026-12-16T22:22:21.642Z",
+      "lastAttempt": "2026-12-17T02:37:52.172Z",
+      "lastSuccess": "2026-12-17T02:37:52.172Z",
       "newest": ""
     },
     "linkedin:7530541469049229314": {
@@ -265,8 +265,8 @@
       "count": 1,
       "created": "2026-12-15T11:45:46.513Z",
       "id": "urn:li:share:7538569978522988546",
-      "lastAttempt": "2026-12-16T22:22:21.642Z",
-      "lastSuccess": "2026-12-16T22:22:21.642Z",
+      "lastAttempt": "2026-12-17T02:37:52.172Z",
+      "lastSuccess": "2026-12-17T02:37:52.172Z",
       "newest": ""
     },
     "x:2124775768513204629": {
@@ -335,8 +335,8 @@
       "count": 1,
       "created": "2026-12-15T10:52:38.000Z",
       "id": "2132790935243088343",
-      "lastAttempt": "2026-12-16T22:22:21.642Z",
-      "lastSuccess": "2026-12-16T22:22:21.642Z",
+      "lastAttempt": "2026-12-17T02:37:52.172Z",
+      "lastSuccess": "2026-12-17T02:37:52.172Z",
       "newest": "2026-12-16T14:03:21.000Z"
     }
   }
