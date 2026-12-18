@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T14:41:03.606Z",
+  "fetchedAt": "2026-12-18T11:03:33.269Z",
   "page": "/posts/avm-bicep-2026-11/",
   "threads": [
     {
@@ -16,9 +16,22 @@
           "replies": [],
           "text": "128 version tags, 68 modules touched, 54 pull requests merged and 238 people: November 2026 in Azure Verified Modules for Bicep. Which of those versions does your team take? #Bicep #AVM\nhttps://t.co/mj566qVnc3 https://t.co/uqFEhWH7P1",
           "url": "https://twitter.com/i/status/2133201314859397260"
+        },
+        {
+          "author": {
+            "handle": "damian_flynn",
+            "name": "Damian Flynn"
+          },
+          "createdAt": "2026-12-17T16:05:47.000Z",
+          "id": "2133594516074401976",
+          "isOwner": true,
+          "likes": 0,
+          "replies": [],
+          "text": "39 of 53 classified merged pull requests (74%) in AVM for Bicep were plumbing in November 2026, and 14 were product changes. Most of the work is the part consumers never see. #Bicep #AVM\nhttps://t.co/mj566qVnc3 https://t.co/vgbQmy3j0C",
+          "url": "https://twitter.com/i/status/2133594516074401976"
         }
       ],
-      "count": 1,
+      "count": 2,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2132790935243088343"
     },
