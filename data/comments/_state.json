@@ -16,13 +16,13 @@
   "platforms": {
     "bluesky": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-18T11:03:33.269Z",
-      "lastSuccess": "2026-12-18T11:03:33.269Z"
+      "lastAttempt": "2026-12-18T11:46:44.021Z",
+      "lastSuccess": "2026-12-18T11:46:44.021Z"
     },
     "linkedin": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-18T11:03:33.269Z",
-      "lastSuccess": "2026-12-18T11:03:33.269Z"
+      "lastAttempt": "2026-12-18T11:46:44.021Z",
+      "lastSuccess": "2026-12-18T11:46:44.021Z"
     },
     "x": {
       "consecutiveFailures": 0,
@@ -205,8 +205,8 @@
       "count": 0,
       "created": "2026-12-18T11:02:54.643Z",
       "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n4wttm5kvz2n",
-      "lastAttempt": "2026-12-18T11:03:33.269Z",
-      "lastSuccess": "2026-12-18T11:03:33.269Z",
+      "lastAttempt": "2026-12-18T11:46:44.021Z",
+      "lastSuccess": "2026-12-18T11:46:44.021Z",
       "newest": ""
     },
     "linkedin:7530541469049229314": {
@@ -277,6 +277,16 @@
       "id": "urn:li:share:7538569978522988546",
       "lastAttempt": "2026-12-18T11:03:33.269Z",
       "lastSuccess": "2026-12-18T11:03:33.269Z",
+      "newest": ""
+    },
+    "linkedin:7539657157269676032": {
+      "accountId": "6a4c1a569d9472faae9d2d0c",
+      "consecutiveFailures": 0,
+      "count": 1,
+      "created": "2026-12-18T11:45:49.400Z",
+      "id": "urn:li:share:7539657157269676032",
+      "lastAttempt": "2026-12-18T11:46:44.021Z",
+      "lastSuccess": "2026-12-18T11:46:44.021Z",
       "newest": ""
     },
     "x:2124775768513204629": {
