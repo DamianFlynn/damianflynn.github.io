@@ -16,18 +16,18 @@
   "platforms": {
     "bluesky": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-19T09:15:27.381Z",
-      "lastSuccess": "2026-12-19T09:15:27.381Z"
+      "lastAttempt": "2026-12-19T14:37:52.626Z",
+      "lastSuccess": "2026-12-19T14:37:52.626Z"
     },
     "linkedin": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-19T09:15:27.381Z",
-      "lastSuccess": "2026-12-19T09:15:27.381Z"
+      "lastAttempt": "2026-12-19T14:37:52.626Z",
+      "lastSuccess": "2026-12-19T14:37:52.626Z"
     },
     "x": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-19T09:15:27.381Z",
-      "lastSuccess": "2026-12-19T09:15:27.381Z"
+      "lastAttempt": "2026-12-19T14:37:52.626Z",
+      "lastSuccess": "2026-12-19T14:37:52.626Z"
     }
   },
   "seen": [
@@ -205,8 +205,8 @@
       "count": 0,
       "created": "2026-12-18T11:02:54.643Z",
       "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n4wttm5kvz2n",
-      "lastAttempt": "2026-12-19T09:15:27.381Z",
-      "lastSuccess": "2026-12-19T09:15:27.381Z",
+      "lastAttempt": "2026-12-19T14:37:52.626Z",
+      "lastSuccess": "2026-12-19T14:37:52.626Z",
       "newest": ""
     },
     "linkedin:7530541469049229314": {
@@ -282,12 +282,12 @@
     "linkedin:7539657157269676032": {
       "accountId": "6a4c1a569d9472faae9d2d0c",
       "consecutiveFailures": 0,
-      "count": 5,
+      "count": 7,
       "created": "2026-12-18T11:45:49.400Z",
       "id": "urn:li:share:7539657157269676032",
-      "lastAttempt": "2026-12-19T09:15:27.381Z",
-      "lastSuccess": "2026-12-19T09:15:27.381Z",
-      "newest": "2026-12-18T16:48:07.538Z"
+      "lastAttempt": "2026-12-19T14:37:52.626Z",
+      "lastSuccess": "2026-12-19T14:37:52.626Z",
+      "newest": "2026-12-19T13:22:56.824Z"
     },
     "x:2124775768513204629": {
       "accountId": "6b02d1167d530f1ebe6a60a6",
@@ -365,8 +365,8 @@
       "count": 1,
       "created": "2026-12-18T10:52:46.000Z",
       "id": "2133878129173098892",
-      "lastAttempt": "2026-12-19T09:15:27.381Z",
-      "lastSuccess": "2026-12-19T09:15:27.381Z",
+      "lastAttempt": "2026-12-19T14:37:52.626Z",
+      "lastSuccess": "2026-12-19T14:37:52.626Z",
       "newest": "2026-12-18T17:41:54.000Z"
     }
   }

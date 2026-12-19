@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T09:15:27.381Z",
+  "fetchedAt": "2026-12-19T14:37:52.626Z",
   "page": "/posts/esphome-rs232-control-for-an-epson-projector/",
   "threads": [
     {
@@ -65,12 +65,36 @@
           },
           "createdAt": "2026-12-18T16:48:07.538Z",
           "id": "urn:li:comment:(urn:li:activity:7539657158230048768,7539733246927069184)",
-          "likes": 0,
-          "replies": [],
+          "likes": 1,
+          "replies": [
+            {
+              "author": {
+                "handle": "damianflynn",
+                "name": "Damian Flynn"
+              },
+              "createdAt": "2026-12-19T13:22:56.824Z",
+              "id": "urn:li:comment:(urn:li:activity:7539657158230048768,7540043999919628288)",
+              "isOwner": true,
+              "likes": 0,
+              "replies": [],
+              "text": "Jimmy Nolan my gosh it’s been much to long Jimmy. Are you still in Castlebar, I’ll message the next time we are there for a coffee. Many happy returns"
+            }
+          ],
           "text": "Ah Damien, I loved this not for the tech solution, which I'm sure is genius, but the fact that you called it a Film and not a Movie, long live the Film. Merry Christmas you you and family."
+        },
+        {
+          "author": {
+            "handle": "aidanmaurinjones",
+            "name": "Aidan Maurin-Jones"
+          },
+          "createdAt": "2026-12-19T13:14:30.855Z",
+          "id": "urn:li:comment:(urn:li:activity:7539657158230048768,7540041877732118528)",
+          "likes": 1,
+          "replies": [],
+          "text": "Very cool! I did the same thing with my TV using ESPHome Serial Proxy and It is great!"
         }
       ],
-      "count": 4,
+      "count": 6,
       "platform": "linkedin",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7539657157269676032/"
     },
