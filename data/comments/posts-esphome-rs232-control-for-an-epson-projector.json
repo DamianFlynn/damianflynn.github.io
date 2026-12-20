@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T14:37:52.626Z",
+  "fetchedAt": "2026-12-20T11:00:17.038Z",
   "page": "/posts/esphome-rs232-control-for-an-epson-projector/",
   "threads": [
     {
@@ -92,9 +92,31 @@
           "likes": 1,
           "replies": [],
           "text": "Very cool! I did the same thing with my TV using ESPHome Serial Proxy and It is great!"
+        },
+        {
+          "author": {
+            "handle": "andres-septer-602aa1a7",
+            "name": "Andres Septer"
+          },
+          "createdAt": "2026-12-20T07:31:50.477Z",
+          "id": "urn:li:comment:(urn:li:activity:7539657158230048768,7540318029117755392)",
+          "likes": 0,
+          "replies": [],
+          "text": "Is there any other reason than \"BECAUSE I CAN\", behind \"put old projector into Home Assistant\"?"
+        },
+        {
+          "author": {
+            "handle": "herve-fougere",
+            "name": "Hervé Fougère"
+          },
+          "createdAt": "2026-12-20T09:17:53.955Z",
+          "id": "urn:li:comment:(urn:li:activity:7539657158230048768,7540344719479005185)",
+          "likes": 0,
+          "replies": [],
+          "text": "Merry Christmas to you and your family"
         }
       ],
-      "count": 6,
+      "count": 8,
       "platform": "linkedin",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7539657157269676032/"
     },
