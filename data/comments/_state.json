@@ -16,18 +16,18 @@
   "platforms": {
     "bluesky": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-21T17:11:11.054Z",
-      "lastSuccess": "2026-12-21T17:11:11.054Z"
+      "lastAttempt": "2026-12-21T17:41:28.647Z",
+      "lastSuccess": "2026-12-21T17:41:28.647Z"
     },
     "linkedin": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-21T17:11:11.054Z",
-      "lastSuccess": "2026-12-21T17:11:11.054Z"
+      "lastAttempt": "2026-12-21T17:41:28.647Z",
+      "lastSuccess": "2026-12-21T17:41:28.647Z"
     },
     "x": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-21T17:11:11.054Z",
-      "lastSuccess": "2026-12-21T17:11:11.054Z"
+      "lastAttempt": "2026-12-21T17:41:28.647Z",
+      "lastSuccess": "2026-12-21T17:41:28.647Z"
     }
   },
   "seen": [
@@ -209,6 +209,16 @@
       "lastSuccess": "2026-12-21T17:11:11.054Z",
       "newest": ""
     },
+    "bluesky:3n572cb7lp62r": {
+      "accountId": "6b035077ddd34ee4f599dbab",
+      "consecutiveFailures": 0,
+      "count": 0,
+      "created": "2026-12-21T17:19:46.956Z",
+      "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n572cb7lp62r",
+      "lastAttempt": "2026-12-21T17:41:28.647Z",
+      "lastSuccess": "2026-12-21T17:41:28.647Z",
+      "newest": ""
+    },
     "linkedin:7530541469049229314": {
       "accountId": "6a4c1a569d9472faae9d2d0c",
       "consecutiveFailures": 0,
@@ -288,6 +298,16 @@
       "lastAttempt": "2026-12-21T17:11:11.054Z",
       "lastSuccess": "2026-12-21T17:11:11.054Z",
       "newest": "2026-12-20T09:17:53.955Z"
+    },
+    "linkedin:7540833645436141568": {
+      "accountId": "6a4c1a569d9472faae9d2d0c",
+      "consecutiveFailures": 0,
+      "count": 1,
+      "created": "2026-12-21T17:40:46.403Z",
+      "id": "urn:li:share:7540833645436141568",
+      "lastAttempt": "2026-12-21T17:41:28.647Z",
+      "lastSuccess": "2026-12-21T17:41:28.647Z",
+      "newest": ""
     },
     "x:2124775768513204629": {
       "accountId": "6b02d1167d530f1ebe6a60a6",
@@ -375,8 +395,8 @@
       "count": 0,
       "created": "2026-12-21T17:10:31.000Z",
       "id": "2135060356733034922",
-      "lastAttempt": "2026-12-21T17:11:11.054Z",
-      "lastSuccess": "2026-12-21T17:11:11.054Z",
+      "lastAttempt": "2026-12-21T17:41:28.647Z",
+      "lastSuccess": "2026-12-21T17:41:28.647Z",
       "newest": ""
     }
   }

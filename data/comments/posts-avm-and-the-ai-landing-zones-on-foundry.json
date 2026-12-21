@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T17:11:11.054Z",
+  "fetchedAt": "2026-12-21T17:41:28.647Z",
   "page": "/posts/avm-and-the-ai-landing-zones-on-foundry/",
   "threads": [
     {
@@ -7,6 +7,18 @@
       "count": 0,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2135060356733034922"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7540833645436141568/"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/damianflynn.com/post/3n572cb7lp62r"
     }
   ]
 }
