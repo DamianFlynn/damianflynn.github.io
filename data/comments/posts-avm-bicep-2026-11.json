@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T11:03:33.269Z",
+  "fetchedAt": "2026-12-21T17:11:11.054Z",
   "page": "/posts/avm-bicep-2026-11/",
   "threads": [
     {
@@ -29,9 +29,22 @@
           "replies": [],
           "text": "39 of 53 classified merged pull requests (74%) in AVM for Bicep were plumbing in November 2026, and 14 were product changes. Most of the work is the part consumers never see. #Bicep #AVM\nhttps://t.co/mj566qVnc3 https://t.co/vgbQmy3j0C",
           "url": "https://twitter.com/i/status/2133594516074401976"
+        },
+        {
+          "author": {
+            "handle": "damian_flynn",
+            "name": "Damian Flynn"
+          },
+          "createdAt": "2026-12-21T14:02:34.000Z",
+          "id": "2135013059441627389",
+          "isOwner": true,
+          "likes": 0,
+          "replies": [],
+          "text": "238 people in November's AVM for Bicep records: 59 labelled Microsoft, 35 community, 144 unknown. 10 first-time contributors (an incomplete count) and 7 returned. #Bicep #AVM\nhttps://t.co/mj566qVnc3 https://t.co/NK0TCw87s6",
+          "url": "https://twitter.com/i/status/2135013059441627389"
         }
       ],
-      "count": 2,
+      "count": 3,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2132790935243088343"
     },
