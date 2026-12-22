@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T15:51:22.491Z",
+  "fetchedAt": "2026-12-22T16:23:26.030Z",
   "page": "/posts/bicep-2026-11/",
   "threads": [
     {
@@ -7,6 +7,18 @@
       "count": 0,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2135402653127504259"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7541176406320410625/"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/damianflynn.com/post/3n5bgaet4ug2t"
     }
   ]
 }

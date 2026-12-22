@@ -16,18 +16,18 @@
   "platforms": {
     "bluesky": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z"
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z"
     },
     "linkedin": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z"
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z"
     },
     "x": {
       "consecutiveFailures": 0,
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z"
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z"
     }
   },
   "seen": [
@@ -215,8 +215,8 @@
       "count": 0,
       "created": "2026-12-21T17:19:46.956Z",
       "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n572cb7lp62r",
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
       "newest": ""
     },
     "bluesky:3n5ayr7sqss2n": {
@@ -225,8 +225,18 @@
       "count": 0,
       "created": "2026-12-22T11:57:40.841Z",
       "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n5ayr7sqss2n",
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
+      "newest": ""
+    },
+    "bluesky:3n5bgaet4ug2t": {
+      "accountId": "6b035077ddd34ee4f599dbab",
+      "consecutiveFailures": 0,
+      "count": 0,
+      "created": "2026-12-22T15:58:47.952Z",
+      "id": "at://did:plc:epkveu5mlyzlggxg57celkrm/app.bsky.feed.post/3n5bgaet4ug2t",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
       "newest": ""
     },
     "linkedin:7530541469049229314": {
@@ -315,8 +325,8 @@
       "count": 1,
       "created": "2026-12-21T17:40:46.403Z",
       "id": "urn:li:share:7540833645436141568",
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
       "newest": ""
     },
     "linkedin:7541115515558129665": {
@@ -325,9 +335,19 @@
       "count": 2,
       "created": "2026-12-22T12:20:49.702Z",
       "id": "urn:li:share:7541115515558129665",
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
       "newest": "2026-12-22T12:45:45.885Z"
+    },
+    "linkedin:7541176406320410625": {
+      "accountId": "6a4c1a569d9472faae9d2d0c",
+      "consecutiveFailures": 0,
+      "count": 1,
+      "created": "2026-12-22T16:22:47.216Z",
+      "id": "urn:li:share:7541176406320410625",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
+      "newest": ""
     },
     "x:2124775768513204629": {
       "accountId": "6b02d1167d530f1ebe6a60a6",
@@ -415,8 +435,8 @@
       "count": 0,
       "created": "2026-12-21T17:10:31.000Z",
       "id": "2135060356733034922",
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
       "newest": ""
     },
     "x:2135341748863881454": {
@@ -425,8 +445,8 @@
       "count": 0,
       "created": "2026-12-22T11:48:40.000Z",
       "id": "2135341748863881454",
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
       "newest": ""
     },
     "x:2135402653127504259": {
@@ -435,8 +455,8 @@
       "count": 0,
       "created": "2026-12-22T15:50:41.000Z",
       "id": "2135402653127504259",
-      "lastAttempt": "2026-12-22T15:51:22.491Z",
-      "lastSuccess": "2026-12-22T15:51:22.491Z",
+      "lastAttempt": "2026-12-22T16:23:26.030Z",
+      "lastSuccess": "2026-12-22T16:23:26.030Z",
       "newest": ""
     }
   }
