@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T12:21:29.572Z",
+  "fetchedAt": "2026-12-22T15:51:22.491Z",
   "page": "/posts/enterprise-lz-2026-11/",
   "threads": [
     {
@@ -9,8 +9,20 @@
       "url": "https://x.com/damian_flynn/status/2135341748863881454"
     },
     {
-      "comments": [],
-      "count": 0,
+      "comments": [
+        {
+          "author": {
+            "handle": "kubencloud",
+            "name": "KubeNCloud"
+          },
+          "createdAt": "2026-12-22T12:45:45.885Z",
+          "id": "urn:li:comment:(urn:li:activity:7541115518481723392,7541121806275862528)",
+          "likes": 0,
+          "replies": [],
+          "text": "Damian Flynn To your question: the fastest way I know is not to read it, but to query it. One Resource Graph query lists the enforcement mode of every assignment across all subscriptions:\npolicyresources\n| where type =~ \"microsoft.authorization/policyassignments\"\n| project name, scope = tostring(properties.scope), mode = tostring(properties.enforcementMode)\nAnything showing DoNotEnforce is report-only, whatever the effect in the definition says. That's the second trap next to the one you describe: \"Audit\" as an effect and \"DoNotEnforce\" as an enforcement mode both look like reporting in the portal, but they're switched off in different places. Running the query after every accelerator update catches the case where something you turned on quietly went back to report-only."
+        }
+      ],
+      "count": 1,
       "platform": "linkedin",
       "url": "https://www.linkedin.com/feed/update/urn:li:share:7541115515558129665/"
     },
