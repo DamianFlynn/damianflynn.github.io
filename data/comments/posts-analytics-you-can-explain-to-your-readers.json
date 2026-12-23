@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T08:11:21.879Z",
+  "fetchedAt": "2026-12-23T08:42:24.939Z",
   "page": "/posts/analytics-you-can-explain-to-your-readers/",
   "threads": [
     {
@@ -7,6 +7,18 @@
       "count": 0,
       "platform": "x",
       "url": "https://x.com/damian_flynn/status/2135649281474244781"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "linkedin",
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7541422776545509376/"
+    },
+    {
+      "comments": [],
+      "count": 0,
+      "platform": "bluesky",
+      "url": "https://bsky.app/profile/damianflynn.com/post/3n5d52d7nmt26"
     }
   ]
 }
